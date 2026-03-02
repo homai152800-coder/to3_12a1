@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Tổ 3 - 12A1</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial;
+    background-image: url("bg.jpg"); /* ảnh hoàng hôn */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* HEADER */
+.header{
+    background:pink;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+/* MENU */
+.menu{
+    background:#333;
+    text-align:center;
+    padding:12px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+}
+
+.menu a:hover{
+    color:#ffd700;
+}
+
+/* SECTION */
+.section{
+    width:85%;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* TIÊU ĐỀ */
+.section h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#1e90ff;
+}
+
+/* MÔ TẢ */
+.description{
+    text-align:center;
+    color:#555;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+/* ===== THÀNH VIÊN ===== */
+.members{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.member{
+    text-align:center;
+    width:170px;
+}
+
+.member img{
+    width:170px;
+    height:170px;
+    object-fit:cover; /* Ảnh tròn nhưng không méo */
+    border-radius:50%;
+}
+
+/* ===== HOẠT ĐỘNG ===== */
+.activity-row{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.activity-row img{
+    width:33%;
+    height:250px;
+    object-fit:cover; /* Giữ ảnh đồng bộ */
+}
+
+/* FOOTER */
+.footer{
+    background:pink;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>TỔ 3 - 12A1</h1>
+<p>Năm học 2025 - 2026 | Thanh xuân rực rỡ</p>
+</div>
+
+<div class="menu">
+<a href="#tv">Thành viên</a>
+<a href="#hoc">Học tập</a>
+<a href="#tt">Thể thao</a>
+<a href="#vn">Văn nghệ</a>
+<a href="#ht">Hội trại</a>
+</div>
+
+<!-- THÀNH VIÊN -->
+<div class="section" id="tv">
+<h2>Thành viên tổ</h2>
+
+<p class="description">
+Tổ 3 gồm những thành viên năng động, đoàn kết và luôn hỗ trợ nhau trong học tập cũng như hoạt động phong trào.
+</p>
+
+<div class="members">
+<div class="member"><img src="mai.jpg"><p>Mai<br>Tổ trưởng</p></div>
+<div class="member"><img src="thy.jpg"><p>Anh Thy<br>Tổ phó</p></div>
+<div class="member"><img src="my.jpg"><p>Thảo My</p></div>
+<div class="member"><img src="sen.jpg"><p>Thùy Sen</p></div>
+<div class="member"><img src="tú.jpg"><p>Tú</p></div>
+<div class="member"><img src="thảo.jpg"><p>Thảo</p></div>
+<div class="member"><img src="huy.jpg"><p>Huy</p></div>
+<div class="member"><img src="huyền.jpg"><p>Huyền</p></div>
+<div class="member"><img src="trúc.jpg"><p>Trúc</p></div>
+<div class="member"><img src="trung.jpg"><p>Trung</p></div>
+</div>
+</div>
+
+<!-- HỌC TẬP -->
+<div class="section" id="hoc">
+<h2>Hoạt động học tập</h2>
+
+<p class="description">
+Các buổi học nhóm và ôn tập đã giúp tổ đạt thành tích tốt trong năm học. 
+Tinh thần trách nhiệm và quyết tâm là điểm mạnh của Tổ 3.
+</p>
+
+<div class="activity-row">
+<img src="hoc1.jpg">
+<img src="hoc2.jpg">
+<img src="hoc3.jpg">
+</div>
+</div>
+
+<!-- THỂ THAO -->
+<div class="section" id="tt">
+<h2>Hoạt động thể thao</h2>
+
+<p class="description">
+Tham gia các hoạt động thể thao giúp các thành viên rèn luyện sức khỏe và tăng tinh thần đoàn kết.
+</p>
+
+<div class="activity-row">
+<img src="thethao1.jpg">
+<img src="thethao2.jpg">
+<img src="thethao3.jpg">
+</div>
+</div>
+
+<!-- VĂN NGHỆ -->
+<div class="section" id="vn">
+<h2>Văn nghệ</h2>
+
+<p class="description">
+Những tiết mục văn nghệ mang lại tiếng cười và những khoảnh khắc đáng nhớ trong các ngày lễ của trường.
+</p>
+
+<div class="activity-row">
+<img src="van1.jpg">
+<img src="van2.jpg">
+<img src="van3.jpg">
+</div>
+</div>
+
+<!-- HỘI TRẠI -->
+<div class="section" id="ht">
+<h2>Hội trại</h2>
+
+<p class="description">
+Hội trại là dịp để tổ thể hiện tinh thần tập thể và sáng tạo. 
+Đây là kỷ niệm đẹp nhất của tuổi học trò.
+</p>
+
+<div class="activity-row">
+<img src="trai1.jpg">
+<img src="trai2.jpg">
+<img src="trai3.jpg">
+</div>
+</div>
+
+<div class="footer">
+© 2026 - Tổ 3 Lớp 12A1
+</div>
+
+</body>
+</html>
